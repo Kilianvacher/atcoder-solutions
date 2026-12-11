@@ -25,6 +25,15 @@ algorithmic knowledge and competitive programming skills.
 | Other | 0 |
 | **Total** | **0** |
 
+### Contest Distribution
+
+| Category | Solved | Distribution |
+|---|---:|---|
+| ABC | 0 | — |
+| ARC | 0 | — |
+| AGC | 0 | — |
+| Other | 0 | — |
+
 ## 🎯 Learning Roadmap
 
 - [ ] C++ Fundamentals
