@@ -1,0 +1,2 @@
+scripts/** linguist-detectable=false
+.github/** linguist-detectable=false
