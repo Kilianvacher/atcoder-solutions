@@ -36,7 +36,7 @@ for category in categories:
 
         contest_id = contest.lower()
 
-        if category == "Other":
+        if category in ("Other", "ABS"):
             task_id = index.lower()
         else:
             task_id = task_overrides.get(

@@ -50,8 +50,8 @@ algorithmic knowledge and competitive programming skills.
 
 | Contest | Problem | Solution | Status |
 |---|---|---|---|
-| abs | [abc081_a - Placing Marbles](https://atcoder.jp/contests/abs/tasks/abc081_a) | [C++](Other/abs/abc081_a-Placing-Marbles.cpp) | ✅ AC |
-| abs | [abc086_a - Product](https://atcoder.jp/contests/abs/tasks/abc086_a) | [C++](Other/abs/abc086_a-Product.cpp) | ✅ AC |
+| abs | [abc081_a - Placing Marbles](https://atcoder.jp/contests/abs/tasks/abc081_a) | [C++](ABS/abs/abc081_a-Placing-Marbles.cpp) | ✅ AC |
+| abs | [abc086_a - Product](https://atcoder.jp/contests/abs/tasks/abc086_a) | [C++](ABS/abs/abc086_a-Product.cpp) | ✅ AC |
 
 ## 🔗 Resources
 
