@@ -19,20 +19,22 @@ algorithmic knowledge and competitive programming skills.
 
 | Contest | Problems solved |
 |---|---:|
+| Beginners Selection (ABS) | 2 |
 | Beginner Contest (ABC) | 0 |
 | Regular Contest (ARC) | 0 |
 | Grand Contest (AGC) | 0 |
-| Other | 2 |
+| Other | 0 |
 | **Total** | **2** |
 
 ### Contest Distribution
 
 | Category | Solved | Distribution |
 |---|---:|---|
+| ABS | 2 | ████████████████████ |
 | ABC | 0 | — |
 | ARC | 0 | — |
 | AGC | 0 | — |
-| Other | 2 | ████████████████████ |
+| Other | 0 | — |
 
 ## 🎯 Learning Roadmap
 

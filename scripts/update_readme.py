@@ -6,7 +6,7 @@ import re
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 
-categories = ["ABC", "ARC", "AGC", "Other"]
+categories = ["ABS", "ABC", "ARC", "AGC", "Other"]
 solutions = []
 
 # Exceptions for non-standard AtCoder task IDs
@@ -45,7 +45,7 @@ for category in categories:
             )
 
         solutions.append({
-            "category": category,
+            "category": "ABS" if contest.lower() == "abs" else category,
             "contest": contest,
             "index": index,
             "name": name.replace("-", " "),
@@ -78,6 +78,7 @@ progress = [
     "",
     "| Contest | Problems solved |",
     "|---|---:|",
+    f"| Beginners Selection (ABS) | {counts['ABS']} |",
     f"| Beginner Contest (ABC) | {counts['ABC']} |",
     f"| Regular Contest (ARC) | {counts['ARC']} |",
     f"| Grand Contest (AGC) | {counts['AGC']} |",

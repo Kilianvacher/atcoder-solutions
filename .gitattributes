@@ -1,2 +1,4 @@
 scripts/** linguist-detectable=false
 .github/** linguist-detectable=false
+*.cpp linguist-language=C++
+*.cpp linguist-detectable=true
