@@ -22,8 +22,8 @@ algorithmic knowledge and competitive programming skills.
 | Beginner Contest (ABC) | 0 |
 | Regular Contest (ARC) | 0 |
 | Grand Contest (AGC) | 0 |
-| Other | 0 |
-| **Total** | **0** |
+| Other | 1 |
+| **Total** | **1** |
 
 ### Contest Distribution
 
@@ -32,7 +32,7 @@ algorithmic knowledge and competitive programming skills.
 | ABC | 0 | — |
 | ARC | 0 | — |
 | AGC | 0 | — |
-| Other | 0 | — |
+| Other | 1 | ████████████████████ |
 
 ## 🎯 Learning Roadmap
 
@@ -48,6 +48,7 @@ algorithmic knowledge and competitive programming skills.
 
 | Contest | Problem | Solution | Status |
 |---|---|---|---|
+| abs | [abc081_a - Placing Marbles](https://atcoder.jp/contests/abs/tasks/abc081_a) | [C++](Other/abs/abc081_a-Placing-Marbles.cpp) | ✅ AC |
 
 ## 🔗 Resources
 
